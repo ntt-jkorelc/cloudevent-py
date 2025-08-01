@@ -1,0 +1,23 @@
+[project]
+name = "cloudevent-py"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "ntt-jkorelc",email = "Justin.Korelc@nttdata.com"}
+]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pydantic (>=2.11.7,<3.0.0)"
+]
+
+[tool.poetry]
+
+[tool.poetry.group.dev.dependencies]
+black = "^25.1.0"
+flake8 = "^7.3.0"
+pylint = "^3.3.7"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
